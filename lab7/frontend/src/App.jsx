@@ -1,4 +1,5 @@
 import Book from "./components/Book";
+import Event from "./components/Event";
 import Fruit from "./components/Fruit";
 import Pen from "./components/Pen";
 import { books } from "./data/books";
@@ -13,7 +14,8 @@ export default function App() {
         <Book book={books[1]} />
         <Pen pen={pens[0]} />
         <Pen pen={pens[1]} />
-        <Fruit/>
+        <Fruit />
+        <Event/>
       </div>
     </>
   );
