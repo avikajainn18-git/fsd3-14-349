@@ -1,24 +1,13 @@
 // function must return single element
-// <> </> : fragements can be used to group multiple elements
-// component: any JS function returns HTML directly
-// component can be called as HTML tag
-// component's first letter must be capital
+// <> </> : fragments can be used to group multiple elements
+// component - any js function returns html directly
+//  component can be called as html tag
 // the tag must be closed
+// component first character must be capital
 
-// import BookList from "./components/BookList";
-// import { books } from "./data";
-
-import { useState } from 'react';
-import MyButton from './components/MyButton';
-import MinusButton from './components/MinusButton';
-import Products from './components/Products';
-
+import Products from "./components/Products";
+import Products19 from "./components/Products19";
 
 export default function App() {
-  
-  return (
-    <>
-    <Products/>
-    </>
-  );
+  return <Products19 />;
 }
